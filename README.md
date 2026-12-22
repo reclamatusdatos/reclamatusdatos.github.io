@@ -141,6 +141,12 @@ Versión 2026.12.1
 
 <div align="center">
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-javierolmedo-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/javierolmedo)
+
+</div>
+
+<div align="center">
+
 Hecho con ❤️ en España
 
 </div>
