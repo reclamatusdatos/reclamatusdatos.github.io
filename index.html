@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- El navegador bloquea cualquier envío: connect-src y form-action en 'none'. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Reclama tus datos: escritos gratis si una empresa los ha filtrado</title>
+<meta name="description" content="Prepara la carta a la empresa, la reclamación ante la AEPD y la petición de indemnización por una filtración o brecha de datos. Gratis, sin registro y sin que tus datos salgan del navegador.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Se filtraron tus datos. Pide explicaciones.">
+<meta property="og:description" content="Escribe una vez lo que ha pasado y llévate los escritos para la empresa y para la AEPD. Gratis y sin registro.">
+<meta property="og:url" content="https://reclamatusdatos.es/">
+<meta property="og:site_name" content="Reclama tus datos">
+<meta property="og:image" content="https://reclamatusdatos.es/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Se filtraron tus datos. Pide explicaciones.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://reclamatusdatos.es/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fuentes/familjen-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/colores.css">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Reclama tus datos",
+  "url": "https://reclamatusdatos.es/",
+  "description": "Prepara la carta a la empresa, la reclamación ante la AEPD y la petición de indemnización por una filtración o brecha de datos en España.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Cualquiera con navegador",
+  "inLanguage": "es",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
+</head>
+<body>
+<a class="saltar" href="#escritos">Ir al formulario</a>
+<svg hidden>
+  <symbol id="i-word" viewBox="0 0 20 20"><path d="M3.500 1.500h8.500l4.500 4.500v12.500h-13z"/><path d="m6.300 9 1.600 6 2.100-4.500 2.100 4.500 1.600-6"/></symbol>
+  <symbol id="i-pdf" viewBox="0 0 20 20"><path d="M3.500 1.500h8.500l4.500 4.500v12.500h-13z"/><path d="M10 7.500v7M7 11.700l3 3 3-3"/></symbol>
+  <symbol id="i-copiar" viewBox="0 0 20 20"><path d="M7 6.500h11v12H7z"/><path d="M13 3.500v-2H2v12h2"/></symbol>
+  <symbol id="i-agenda" viewBox="0 0 20 20"><path d="M2 4h16v14.500H2zM2 8.500h16M6 1v3M14 1v3M10 10.700v5.600M7.200 13.500h5.600"/></symbol>
+  <symbol id="i-mensaje" viewBox="0 0 20 20"><path d="M2 2.500h16v12H9l-4.500 4v-4H2z"/><path d="M6 6.800h8M6 10.200h5"/></symbol>
+  <symbol id="i-navegador" viewBox="0 0 24 24"><path d="M2 3.500h20v17H2zM2 8.500h20M5 6h.1M8 6h.1M8.500 14.500l2.500 2.500 5-5"/></symbol>
+  <symbol id="i-sin-nube" viewBox="0 0 24 24"><path d="M6.500 18.500a4.300 4.300 0 0 1-.5-8.500 6 6 0 0 1 11.500-1 4.800 4.800 0 0 1 .5 9.500zM3 3l18 18"/></symbol>
+  <symbol id="i-borrar" viewBox="0 0 24 24"><path d="M3 6h18M8.500 6V2.500h7V6M5.500 6l1 15.500h11l1-15.500M10 10.500v7M14 10.500v7"/></symbol>
+  <symbol id="i-teclado" viewBox="0 0 24 24"><path d="M1.500 5.500h21v13h-21zM5.500 9.500h.1M9.500 9.500h.1M13.500 9.500h.1M17.500 9.500h.1M7.500 14.500h9"/></symbol>
+  <symbol id="i-clave" viewBox="0 0 24 24"><path d="M1.500 6.500h21v11h-21zM6 10v4M4.300 11l3.400 2M7.700 11l-3.400 2M12 10v4M10.300 11l3.400 2M13.700 11l-3.400 2M16.500 14h3.500"/></symbol>
+  <symbol id="i-distintas" viewBox="0 0 24 24"><path d="M10.500 6a3.500 3.500 0 1 1-7 0 3.500 3.500 0 0 1 7 0zM10.500 6h11v3.500M17.500 6v2.500M10.500 17a3.500 3.500 0 1 1-7 0 3.500 3.500 0 0 1 7 0zM10.500 17h11v3.500M15 17v2.500M18.200 17v2.500"/></symbol>
+  <symbol id="i-dos-pasos" viewBox="0 0 24 24"><path d="M5 1.500h14v21H5zM10.500 19.500h3M8.500 9.800l2.500 2.500 4.500-5"/></symbol>
+  <symbol id="i-cuelga" viewBox="0 0 24 24"><path d="M3 2.500h5l2 5.500-3 2c1.500 3 4 5.500 7 7l2-3 5.500 2v5C11 21 3 13 3 2.500zM14.500 3l6 6M20.500 3l-6 6"/></symbol>
+  <symbol id="i-tarjeta" viewBox="0 0 24 24"><path d="M1.500 4.500h21v15h-21zM1.500 9h21M5 15.500h5"/></symbol>
+  <symbol id="i-dni" viewBox="0 0 24 24"><path d="M1.500 4h21v16h-21zM5 8h5v4.500H5zM4.500 16h6M14 8.500h5.500M14 12h5.500M14 15.500h3.500"/></symbol>
+  <symbol id="i-correo" viewBox="0 0 24 24"><path d="M1.500 4.500h21v15h-21zM2 5.500l10 8 10-8"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><path d="M2 4h20v16H2zM2 17l6-6 5 5 3-3 6 5M15.500 8.500h1.500"/></symbol>
+  <symbol id="i-papeles" viewBox="0 0 24 24"><path d="M7.500 6.500h12v16h-12zM4.500 18V2h11.500M11 12h5M11 16.500h5"/></symbol>
+  <symbol id="i-enviar" viewBox="0 0 24 24"><path d="M2 11 22 2.500 15 21.500l-4-8zM22 2.500l-11 11"/></symbol>
+  <symbol id="i-abierto" viewBox="0 0 24 24"><path d="M3 11h18v11.500H3zM7 11V6.500a5 5 0 0 1 9.500-2.200M12 15v3.500"/></symbol>
+  <symbol id="i-cerrado" viewBox="0 0 24 24"><path d="M3 11h18v11.500H3zM7 11V7a5 5 0 0 1 10 0v4M8.500 16.500l2.500 2.500 4.500-4.500"/></symbol>
+  <symbol id="i-duda" viewBox="0 0 24 24"><path d="M2 2.500h20v15H12L6.500 22v-4.500H2zM9 8a3 3 0 1 1 3.800 2.900q-.8.300-.8 1.100M12 13.800v1.200"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 20 20"><path d="M15 2h-1.500C11 2 9.500 3.500 9.500 6v13M5.500 9.500h8.500"/></symbol>
+  <symbol id="i-x" viewBox="0 0 20 20"><path d="M2.500 2.500h4l11 15h-4zM17 2.500l-6.200 6.400M9.200 11.100 3 17.500"/></symbol>
+  <symbol id="i-enlace" viewBox="0 0 20 20"><path d="M8 5h-6v10h6M12 5h6v10h-6M6 10h8"/></symbol>
+</svg>
+<canvas class="mundo" id="mundo" aria-hidden="true"></canvas>
+<canvas class="chispas" id="chispas" aria-hidden="true"></canvas>
+
+<header class="barra">
+  <div class="ancho">
+    <a class="marca" href="#inicio"><svg viewBox="0 0 20 18" width="24" height="22" aria-hidden="true"><path fill="currentColor" d="M0 0h5v18H0zM5 0h5v5H5z"/><path class="suelta" d="M12 1h3v3h-3zM14 7h3v3h-3zM9 9h3v3H9zM17 12h2.500v2.500H17zM11 15h2.500v2.500H11z"/></svg> Reclama tus datos</a>
+    <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="secciones">Menú</button>
+    <nav id="secciones" aria-label="Secciones">
+      <a href="#papeles"><svg class="icono" aria-hidden="true"><use href="#i-papeles"/></svg> Qué puedes pedir</a>
+      <a href="#entrega"><svg class="icono" aria-hidden="true"><use href="#i-enviar"/></svg> Cómo se entrega</a>
+      <a href="#plazos"><svg class="icono" aria-hidden="true"><use href="#i-agenda"/></svg> Plazos</a>
+      <a href="#protege"><svg class="icono" aria-hidden="true" id="candadito"><use href="#i-abierto"/></svg> Protégete</a>
+      <a href="#dudas"><svg class="icono" aria-hidden="true"><use href="#i-duda"/></svg> Dudas</a>
+    </nav>
+    <a class="boton menor" href="#escritos">Preparar escritos</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="portada" data-zona="portada">
+  <div class="ancho">
+    <h1><span class="frase" id="frase">Se filtraron</span> <span class="palabra" id="palabra">tus datos</span> <span class="frase" data-claro>Pide explicaciones.</span></h1>
+    <div class="pie-portada" data-claro>
+      <p class="entrada">Escribe una vez lo que ha pasado y llévate la carta a la empresa, la reclamación para la AEPD y, si has sufrido un daño, la petición de indemnización.</p>
+      <form id="empezar" autocomplete="off" spellcheck="false">
+        <div class="casilla-inicio">
+          <label for="primera">¿Quién tenía tus datos?</label>
+          <input id="primera" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" maxlength="150" placeholder="Empresa u organismo">
+        </div>
+        <button class="boton">Preparar mis escritos</button>
+      </form>
+      <p class="garantia">Gratis y sin registro. Lo que escribes no sale de tu navegador. <a href="#protege">¿Te acabas de enterar? Protégete primero.</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="papeles" class="papeles" data-zona="papeles">
+  <div class="ancho">
+    <article class="paso">
+      <div class="forma" data-forma="sobre" aria-hidden="true"></div>
+      <div class="dicho" data-claro>
+        <h2>Primero, una carta para que lo expliquen</h2>
+        <p>Pregunta si estás en la brecha, qué datos salieron y qué han hecho para protegerte. Empieza por aquí, porque su respuesta es la prueba que necesitarás después.</p>
+        <dl>
+          <div><dt>Va a</dt><dd>La empresa u organismo que tenía tus datos</dd></div>
+          <div><dt>Contestan en</dt><dd>Un mes, ampliable otros dos si es complejo</dd></div>
+          <div><dt>Cuesta</dt><dd>Nada</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="paso">
+      <div class="forma" data-forma="lupa" aria-hidden="true"></div>
+      <div class="dicho" data-claro>
+        <h2>Después, la reclamación para que lo investiguen</h2>
+        <p>Pide que investiguen si la entidad protegía bien tus datos. Puede acabar en sanción, pero no en una indemnización para ti.</p>
+        <dl>
+          <div><dt>Va a</dt><dd>La Agencia o, con algunos organismos públicos, la autoridad autonómica</dd></div>
+          <div><dt>Contestan en</dt><dd>Tres meses para decirte si la admiten</dd></div>
+          <div><dt>Cuesta</dt><dd>Nada</dd></div>
+        </dl>
+      </div>
+    </article>
+    <article class="paso">
+      <div class="forma" data-forma="euro" aria-hidden="true"></div>
+      <div class="dicho" data-claro>
+        <h2>Y si hay daño, la indemnización</h2>
+        <p>Reclama una cantidad por un daño real que puedas demostrar. Si no hay acuerdo, el siguiente paso es el juzgado.</p>
+        <dl>
+          <div><dt>Va a</dt><dd>La empresa o el organismo público</dd></div>
+          <div><dt>Contestan en</dt><dd>30 días naturales la empresa, seis meses la Administración</dd></div>
+          <div><dt>Cuesta</dt><dd>El envío con prueba de entrega</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="escritos" class="mesa" data-zona="escritos">
+  <div class="ancho">
+    <div class="cabecera" data-claro>
+      <h2>Cuenta qué ha pasado</h2>
+      <p>Cada letra que tecleas va a su sitio en los escritos. Pulsa un hueco del papel y te lleva a su casilla.</p>
+    </div>
+
+    <div class="promesa" id="promesa">
+      <div class="titular">
+        <h3>Esta web no guarda nada de lo que escribes</h3>
+        <p class="clave">Solo genera tus escritos. No almacena ningún dato.</p>
+        <svg class="ventana" viewBox="0 0 470 262" aria-hidden="true">
+          <g class="marco"><path class="blanco" d="M3 3h372v232H3z"/><path d="M3 41h372"/><path class="macizo" d="M18 16h12v12H18zM38 16h12v12H38zM58 16h12v12H58z"/><path d="M92 13h264v18H92z"/></g>
+          <path class="casillas" d="M24 64h88v20H24zM24 98h88v20H24zM24 132h88v20H24zM24 166h50v20H24z"/>
+          <g class="hojas">
+            <g class="copia-3"><path class="rosa-3" d="M176 66h112v146H176z"/></g>
+            <g class="copia-2"><path class="amarilla-2" d="M158 66h112v146H158z"/></g>
+            <g class="copia-1"><path class="blanca-1" d="M138 66h112v146H138z"/><path class="renglon r1" d="M154 90h56"/><path class="renglon r2" d="M154 112h80"/><path class="renglon r3" d="M154 134h80"/><path class="renglon r4" d="M154 156h64"/><path class="renglon r5" d="M154 178h80"/></g>
+          </g>
+          <g class="escapa e1"><text x="252" y="112">@</text></g>
+          <g class="escapa e2"><path class="macizo" fill-rule="evenodd" d="M250 130h30v24h-30zM254 134v12l6-6 6 6 4-4 6 6v-14zM269 136h4v4h-4z"/></g>
+          <g class="escapa e3"><text x="254" y="192">7</text></g>
+          <g class="candado"><path class="arco" d="M362 168v-26a27 27 0 0 1 54 0v26"/><path class="cuerpo" d="M340 166h98v82h-98z"/><path class="ojo" d="M382 192h14v30h-14z"/></g>
+        </svg>
+      </div>
+      <ul class="hechos">
+        <li><span class="ficha"><svg aria-hidden="true"><use href="#i-navegador"/></svg></span><p><strong>Todo pasa en tu navegador.</strong> Los escritos se crean en tu propio equipo.</p></li>
+        <li><span class="ficha"><svg aria-hidden="true"><use href="#i-sin-nube"/></svg></span><p><strong>No se envía a ningún sitio.</strong> Puedes comprobarlo: desconecta internet y verás que sigue funcionando.</p></li>
+        <li><span class="ficha"><svg aria-hidden="true"><use href="#i-borrar"/></svg></span><p><strong>Se borra todo al salir.</strong> También si recargas la página.</p></li>
+        <li><span class="ficha"><svg aria-hidden="true"><use href="#i-teclado"/></svg></span><p><strong>Sin autocompletado, corrector ni sugerencias</strong> en ninguna casilla, para evitar que tus datos queden registrados. <span class="matiz">El teclado del móvil es otra aplicación y <strong>puede no hacernos caso</strong>. Si te preocupa, abre la web en una <strong>ventana de incógnito</strong>.</span></p></li>
+      </ul>
+    </div>
+
+    <noscript><p class="aviso">El formulario necesita JavaScript, porque los escritos se crean en tu propio navegador.</p></noscript>
+
+    <div class="taller">
+      <form id="datos" data-claro autocomplete="off" spellcheck="false" novalidate>
+        <ol class="indice" aria-label="Apartados del formulario">
+          <li><button type="button" data-ir="0" aria-current="step"><span>Entidad</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8" fill="none" stroke="currentColor" stroke-width="2.200"/></svg></button></li>
+          <li><button type="button" data-ir="1"><span>Brecha</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8" fill="none" stroke="currentColor" stroke-width="2.200"/></svg></button></li>
+          <li><button type="button" data-ir="2"><span>Tu caso</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8" fill="none" stroke="currentColor" stroke-width="2.200"/></svg></button></li>
+          <li><button type="button" data-ir="3"><span>Documentos</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8" fill="none" stroke="currentColor" stroke-width="2.200"/></svg></button></li>
+          <li><button type="button" data-ir="4"><span>Tú</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8" fill="none" stroke="currentColor" stroke-width="2.200"/></svg></button></li>
+          <li><button type="button" data-ir="5"><span>Indemnización</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8" fill="none" stroke="currentColor" stroke-width="2.200"/></svg></button></li>
+        </ol>
+
+        <fieldset class="apartado">
+          <legend>La entidad</legend>
+          <div class="impreso">
+            <div class="opciones dos" role="radiogroup" aria-label="Tipo de entidad">
+              <label><input type="radio" name="tipo" value="privada" checked> <span>Empresa privada</span></label>
+              <label><input type="radio" name="tipo" value="publica"> <span>Organismo o empresa pública</span></label>
+            </div>
+            <div class="campo todo" data-si="publica">
+              <label for="ambito">¿De qué Administración es?</label>
+              <select id="ambito" name="ambito">
+                <option value="estatal">Del Estado</option>
+                <option value="territorial">Autonómica o local (consejería, ayuntamiento, empresa municipal, hospital, universidad)</option>
+              </select>
+            </div>
+            <div class="campo todo">
+              <label for="entidad">Nombre</label>
+              <input id="entidad" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="entidad" maxlength="150">
+            </div>
+            <label class="marca-campo" data-si="privada"><input type="checkbox" name="servicioPublico" aria-describedby="ayuda-servicio"> <span>Es privada, pero presta un servicio público autonómico o local</span></label>
+            <p class="ayuda" id="ayuda-servicio" data-si="privada">Por ejemplo, un hospital concertado o la concesionaria del agua. En Cataluña, también las universidades privadas. Si la empresa es del propio ayuntamiento o de la comunidad, marca arriba que es pública.</p>
+            <div class="campo todo" data-si="territorial">
+              <label for="comunidad">¿Dónde está?</label>
+              <select id="comunidad" name="comunidad">
+                <option value="otra">En otra comunidad</option>
+                <option value="andalucia">Andalucía</option>
+                <option value="cataluna">Cataluña</option>
+                <option value="euskadi">País Vasco</option>
+              </select>
+            </div>
+            <div class="campo" data-si="privada">
+              <label for="entidadNif">NIF, si lo sabes</label>
+              <input id="entidadNif" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="entidadNif" maxlength="20">
+            </div>
+            <div class="campo" data-si="publica">
+              <label for="dir3">Código DIR3, te lo dan en el registro</label>
+              <input id="dir3" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="dir3" maxlength="20">
+            </div>
+            <div class="campo">
+              <label for="entidadCorreo">Correo de protección de datos</label>
+              <input id="entidadCorreo" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="entidadCorreo" type="email" maxlength="120" aria-describedby="ayuda-dpd">
+            </div>
+            <div class="campo todo">
+              <label for="entidadDomicilio">Domicilio de la entidad</label>
+              <input id="entidadDomicilio" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="entidadDomicilio" maxlength="200">
+            </div>
+            <p class="ayuda" id="ayuda-dpd">Ese correo y el domicilio suelen estar en la política de privacidad de su web.</p>
+            <div class="campo">
+              <label for="relacion">Tu relación con ella</label>
+              <select id="relacion" name="relacion">
+                <option value="">Elige una</option>
+                <option value="comercial">Cliente</option>
+                <option value="laboral">Trabajo</option>
+                <option value="candidatura">Envié mi candidatura a un empleo</option>
+                <option value="sanitaria">Paciente</option>
+                <option value="academica">Estudios</option>
+                <option value="administrativa">Trámites con la Administración</option>
+                <option value="asociativa">Socio o afiliado</option>
+                <option value="ninguna">Ninguna, que yo sepa</option>
+              </select>
+            </div>
+            <label class="marca-campo" data-si="duradera"><input type="checkbox" name="terminada"> <span>Ya ha terminado</span></label>
+            <div class="campo todo" data-si="conrelacion">
+              <label for="detalle">Cuenta algo más de esa relación, si quieres</label>
+              <input id="detalle" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="detalle" maxlength="200" aria-describedby="ayuda-detalle">
+            </div>
+            <p class="ayuda" id="ayuda-detalle" data-si="conrelacion">Por ejemplo: «Soy cliente desde 2019 y tengo contratada la fibra». Les ayuda a encontrarte.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="apartado">
+          <legend>La brecha</legend>
+          <div class="impreso">
+            <div class="opciones dos" role="radiogroup" aria-label="Te ha avisado la entidad">
+              <label><input type="radio" name="aviso" id="aviso" value="si"> <span>Me ha avisado la entidad</span></label>
+              <label><input type="radio" name="aviso" value="no"> <span>Lo he sabido por otra vía</span></label>
+            </div>
+            <div class="campo">
+              <label for="fecha">¿Qué día lo supiste?</label>
+              <input id="fecha" name="fecha" type="date" min="2018-05-25">
+            </div>
+            <div class="campo" data-si="sinaviso">
+              <label for="fuente">¿Cómo?</label>
+              <select id="fuente" name="fuente">
+                <option value="prensa">Por la prensa o un registro público</option>
+                <option value="fraude">Por intentos de fraude</option>
+                <option value="otra">De otra forma</option>
+              </select>
+            </div>
+            <div class="campo todo" data-si="sinaviso">
+              <label for="avisoPosterior">¿Te ha avisado después la entidad?</label>
+              <select id="avisoPosterior" name="avisoPosterior">
+                <option value="">Prefiero no decirlo en el escrito</option>
+                <option value="no">No, hasta hoy no</option>
+                <option value="si">Sí, más tarde</option>
+              </select>
+            </div>
+            <fieldset class="lista">
+              <legend>¿Qué datos salieron?</legend>
+              <div class="opciones dos" id="lista-datos"></div>
+            </fieldset>
+            <p class="ayuda">¿No sabes qué se filtró? Busca la empresa en <a href="https://brechas.es/" target="_blank" rel="noopener">brechas.es</a>, un registro público de brechas en España.</p>
+            <div class="campo todo">
+              <label for="otrosDatos">Otros datos</label>
+              <input id="otrosDatos" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="otrosDatos" maxlength="160">
+            </div>
+            <div class="campo">
+              <label for="previa">¿Ya les has escrito?</label>
+              <select id="previa" name="previa">
+                <option value="no">Todavía no</option>
+                <option value="sin">Sí, y no han contestado</option>
+                <option value="insuficiente">Sí, pero no aclaran nada</option>
+              </select>
+            </div>
+            <div class="campo" data-si="previa">
+              <label for="previaFecha">¿Cuándo?</label>
+              <input id="previaFecha" name="previaFecha" type="date" min="2018-05-25">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="apartado">
+          <legend>Tu caso, con tus palabras</legend>
+          <div class="impreso">
+            <p class="todo">Esta parte hace que tus escritos no parezcan una plantilla. Es opcional y sale tal como la escribas.</p>
+            <fieldset class="lista">
+              <legend>¿Qué has notado o qué temes?</legend>
+              <div class="opciones" id="lista-consecuencias"></div>
+            </fieldset>
+            <div class="campo todo">
+              <label for="relato">¿Qué te ha pasado desde entonces?</label>
+              <textarea id="relato" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="relato" rows="5" maxlength="1600" aria-describedby="ayuda-relato"></textarea>
+            </div>
+            <p class="ayuda" id="ayuda-relato">Sale en la carta y en la reclamación. Pon fechas, importes y hechos que puedas demostrar, sin adjetivos ni acusaciones.</p>
+            <div class="campo todo">
+              <label for="preocupa">¿Qué es lo que más te preocupa?</label>
+              <textarea id="preocupa" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="preocupa" rows="3" maxlength="500" aria-describedby="ayuda-preocupa"></textarea>
+            </div>
+            <p class="ayuda" id="ayuda-preocupa">Sale en la carta y en la reclamación. Por ejemplo: «Que pidan un préstamo con mi DNI».</p>
+            <div class="campo todo">
+              <label for="preguntas">¿Qué quieres que te aclaren?</label>
+              <textarea id="preguntas" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="preguntas" rows="3" maxlength="700" aria-describedby="ayuda-preguntas"></textarea>
+            </div>
+            <p class="ayuda" id="ayuda-preguntas">Sale en la carta, con una pregunta por línea. Por ejemplo: «¿Desde cuándo lo sabían?» o «¿Estaba cifrada mi contraseña?».</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="apartado">
+          <legend>Los documentos que tienes</legend>
+          <div class="impreso">
+            <p class="ayuda">Marca solo los que puedas adjuntar. En los escritos salen numerados, así que ponles ese mismo número.</p>
+            <div class="opciones" id="lista-pruebas"></div>
+            <div class="campo todo">
+              <label for="otrasPruebas">Otro documento</label>
+              <input id="otrasPruebas" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="otrasPruebas" maxlength="160">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="apartado">
+          <legend>Tú</legend>
+          <div class="impreso">
+            <div class="campo todo">
+              <label for="nombre">Nombre y apellidos</label>
+              <input id="nombre" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="nombre" maxlength="120">
+            </div>
+            <div class="campo">
+              <label for="dni">DNI, NIE o pasaporte</label>
+              <input id="dni" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="dni" maxlength="20" aria-describedby="ayuda-dni">
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono, opcional</label>
+              <input id="telefono" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="telefono" type="tel" maxlength="20">
+            </div>
+            <p class="ayuda" id="ayuda-dni">El documento no aparece en la carta a la entidad, porque allí no hace falta.</p>
+            <div class="campo todo">
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="correo" type="email" maxlength="120">
+            </div>
+            <div class="campo todo">
+              <label for="domicilio">Domicilio completo</label>
+              <input id="domicilio" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="domicilio" maxlength="200">
+            </div>
+            <div class="campo todo">
+              <label for="localidad">Localidad donde firmas</label>
+              <input id="localidad" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="localidad" maxlength="80">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="apartado">
+          <legend>La indemnización</legend>
+          <div class="impreso">
+            <label class="marca-campo"><input type="checkbox" name="hayDano" id="hayDano"> <span>He sufrido un daño y puedo demostrarlo</span></label>
+            <p class="ayuda" data-si="sindano">Si todavía no te ha pasado nada, deja esto sin marcar. Con la carta y la reclamación tienes lo que necesitas ahora.</p>
+            <div class="campo todo" data-si="dano">
+              <label for="dano">Qué daño es y por qué viene de la brecha</label>
+              <textarea id="dano" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="dano" rows="6" maxlength="3000" aria-describedby="ayuda-dano"></textarea>
+            </div>
+            <p class="ayuda" id="ayuda-dano" data-si="dano">Por ejemplo, un cargo de 240 € hecho con la tarjeta filtrada, o las bajas y consultas médicas por la ansiedad que te ha causado.</p>
+            <div class="campo todo" data-si="dano">
+              <label for="danoFecha">¿Qué día se produjo o lo notaste?</label>
+              <input id="danoFecha" name="danoFecha" type="date" min="2018-05-25">
+            </div>
+            <div class="campo" data-si="dano">
+              <label for="material">Daño económico, en euros</label>
+              <input id="material" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="material" inputmode="decimal" maxlength="14">
+            </div>
+            <div class="campo" data-si="dano">
+              <label for="moral">Daño inmaterial, en euros</label>
+              <input id="moral" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" name="moral" inputmode="decimal" maxlength="14">
+            </div>
+            <p class="error" id="error-importe" hidden>Escribe solo la cantidad, por ejemplo 240 o 1.250,50.</p>
+            <div class="campo todo" data-si="danopublico">
+              <label for="notificacion">¿Cómo quieres que te notifiquen?</label>
+              <select id="notificacion" name="notificacion" aria-describedby="ayuda-notificacion">
+                <option value="papel">En papel, en mi domicilio</option>
+                <option value="electronica">Por internet, con certificado o Cl@ve</option>
+              </select>
+            </div>
+            <p class="ayuda" id="ayuda-notificacion" data-si="danopublico">Por internet, si no abres la notificación en diez días naturales cuenta como rechazada y el plazo corre igual.</p>
+          </div>
+        </fieldset>
+
+        <div class="avance">
+          <button type="button" class="enlace" id="atras">Atrás</button>
+          <button type="submit" class="boton tinta" id="siguiente">Siguiente</button>
+        </div>
+        <button type="reset" class="enlace borrar">Borrar todo lo que he escrito</button>
+      </form>
+
+      <div class="visor" id="visor">
+        <div class="pestanas" role="tablist" aria-label="Escritos">
+          <button type="button" role="tab" id="t-carta" aria-controls="papel" aria-selected="true" data-papel="carta" class="blanca"><span>Carta</span><svg class="lista-ya" viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8"/></svg></button>
+          <button type="button" role="tab" id="t-guion" aria-controls="papel" aria-selected="false" tabindex="-1" data-papel="guion" class="amarilla"><span>AEPD</span><svg class="lista-ya" viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8"/></svg></button>
+          <button type="button" role="tab" id="t-indemnizacion" aria-controls="papel" aria-selected="false" tabindex="-1" data-papel="indemnizacion" class="rosa"><span>Indemnización</span><svg class="lista-ya" viewBox="0 0 16 16" aria-hidden="true"><path d="m2.500 8.500 3.500 3.500 7.500-8"/></svg></button>
+        </div>
+        <div class="bloc" id="bloc" data-activo="carta">
+          <div class="copia rosa"></div>
+          <div class="copia amarilla"></div>
+          <div class="copia blanca"></div>
+          <div id="papel" class="papel blanca" role="tabpanel" aria-labelledby="t-carta" tabindex="0"></div>
+          <span class="sello" id="sello" aria-hidden="true" hidden>Completo</span>
+        </div>
+        <div class="acciones">
+          <p id="contador" hidden></p>
+          <p id="faltan"></p>
+          <ul id="notas"></ul>
+          <div class="botones">
+            <button type="button" class="boton con-icono" id="word"><svg class="icono" aria-hidden="true"><use href="#i-word"/></svg> <span>Descargar Word</span></button>
+            <button type="button" class="boton claro con-icono" id="pdf"><svg class="icono" aria-hidden="true"><use href="#i-pdf"/></svg> <span>Descargar PDF</span></button>
+            <button type="button" class="boton claro con-icono" id="copiar"><svg class="icono" aria-hidden="true"><use href="#i-copiar"/></svg> <span>Copiar texto</span></button>
+          </div>
+          <p id="estado" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="entrega" class="entrega" data-zona="entrega">
+  <div class="ancho">
+    <div class="cabecera" data-claro>
+      <h2>Cómo se entrega cada uno</h2>
+      <p class="remarcado"><strong>Guarda siempre la prueba de que lo enviaste y de que lo recibieron.</strong> Sin ella, los plazos no se pueden demostrar.</p>
+    </div>
+    <div class="mazo">
+      <article class="blanca">
+        <div class="modo"><h3 data-claro>La carta</h3><div class="via" data-texto="@" aria-hidden="true"></div></div>
+        <ol data-claro>
+        <li>Lee el escrito y corrige lo que no encaje con tu caso.</li>
+        <li>Envíalo al correo de protección de datos de la entidad, desde la dirección con la que te conocen.</li>
+        <li>Apunta la fecha y guarda el correo enviado y la respuesta.</li>
+        <li>Si pasa un mes sin respuesta, puedes reclamar también por eso ante la AEPD. Es <a href="https://www.aepd.es/preguntas-frecuentes/13-reclamaciones/FAQ-1303-puedo-interponer-una-reclamacion-respecto-al-ejercicio-de-los-derechos-de-proteccion-de-datos" target="_blank" rel="noopener">otra reclamación</a>, con su propio formulario.</li>
+      </ol>
+      </article>
+      <article class="amarilla">
+        <div class="modo"><h3 data-claro>La reclamación</h3><div class="via" data-texto="www" aria-hidden="true"></div></div>
+        <div>
+        <ol data-claro>
+        <li>Entra en la sede electrónica desde la <a href="https://www.aepd.es/preguntas-frecuentes/13-reclamaciones/FAQ-1301-como-puedo-interponer-una-reclamacion-si-han-vulnerado-mis-datos-de-caracter-personal" target="_blank" rel="noopener">página de reclamaciones de la AEPD</a>.</li>
+        <li>Elige la reclamación por una brecha de seguridad. Si no la ves en la lista, entra por «Otros». No uses la «notificación de brechas», que es solo para empresas y organismos. La AEPD tiene <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-16062" target="_blank" rel="noopener">un modelo específico</a> y el general no vale para esto.</li>
+        <li>Copia cada apartado del guion y adjunta tus documentos con el mismo número que llevan en el resumen.</li>
+        <li>Descarga el justificante de presentación.</li>
+      </ol>
+        <p data-claro>En Andalucía, Cataluña y el País Vasco, los organismos autonómicos y locales, y las empresas que prestan un servicio público suyo, tienen su propia autoridad y su propio formulario. El guion te dice cuál es.</p>
+        </div>
+      </article>
+      <article class="rosa">
+        <div class="modo"><h3 data-claro>La indemnización</h3><div class="via" data-forma="acuse" aria-hidden="true"></div></div>
+        <ol data-claro>
+        <li>Pide a un abogado que la revise, sobre todo si la cantidad es alta.</li>
+        <li>A una empresa, envíala por burofax con certificación de texto y acuse de recibo.</li>
+        <li>A un organismo público, preséntala en el <a href="https://reg.redsara.es/" target="_blank" rel="noopener">registro electrónico</a> o en una <a href="https://administracion.gob.es/informacion/buscador-de-oficinas" target="_blank" rel="noopener">oficina de registro</a>.</li>
+        <li>Si la empresa no contesta en 30 días naturales, el intento de acuerdo se da por terminado y puedes demandar.</li>
+        <li>No la dejes para el final. La carta solo pide información y no detiene el plazo para reclamar el daño, y no cuentes con que lo haga la reclamación ante la AEPD.</li>
+      </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="plazos" class="plazos" data-zona="plazos">
+  <div class="ancho">
+    <div class="cabecera">
+      <h2 data-claro>Tus plazos, con fecha</h2>
+      <p data-claro>Pon el día en que lo entregas. Las fechas son orientativas, porque cada plazo cuenta desde que lo reciben.</p>
+    </div>
+    <div class="calendario" id="calendario">
+      <div class="regla">
+        <div class="reloj">
+          <label for="entregado">Lo entrego el</label>
+          <input id="entregado" type="date" autocomplete="off" min="2018-05-25">
+        </div>
+        <ol class="meses" id="meses" aria-hidden="true"></ol>
+      </div>
+      <ol class="barras">
+        <li data-meses="1" data-extra="2">
+          <div class="cifra" data-cifra="1 mes" aria-hidden="true"></div>
+          <div data-claro><h3>La carta: un mes</h3><p>La entidad responde a tu carta. Puede sumar dos meses más si te lo dice dentro del primero. <a href="https://www.boe.es/doue/2016/119/L00001-00088.pdf" target="_blank" rel="noopener">RGPD, art. 12.3</a></p></div>
+          <div class="tramo blanca"><i></i><b></b> <button type="button" class="enlace con-icono" data-agenda="carta"><svg class="icono" aria-hidden="true"><use href="#i-agenda"/></svg> <span>Añadir al calendario</span></button></div>
+        </li>
+        <li data-meses="3">
+          <div class="cifra" data-cifra="3 meses" aria-hidden="true"></div>
+          <div data-claro><h3>La AEPD: tres meses</h3><p>Te comunica si admite la reclamación. Si no dice nada en ese tiempo, la tramitación sigue adelante. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a6-7" target="_blank" rel="noopener">LO 3/2018, art. 65</a></p></div>
+          <div class="tramo amarilla"><i></i><b></b> <button type="button" class="enlace con-icono" data-agenda="guion"><svg class="icono" aria-hidden="true"><use href="#i-agenda"/></svg> <span>Añadir al calendario</span></button></div>
+        </li>
+        <li data-dias="30">
+          <div class="cifra" data-cifra="30 días" aria-hidden="true"></div>
+          <div data-claro><h3>La empresa: 30 días naturales</h3><p>Contesta a tu propuesta de negociación. Si no contesta, puedes demandar sin repetir el intento durante un año desde que la recibió. Si negociáis y no hay acuerdo, durante un año desde que termina. Es un plazo distinto del que tienes para reclamar el daño. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-76#a1-2" target="_blank" rel="noopener">LO 1/2025, arts. 7 y 10</a></p></div>
+          <div class="tramo rosa"><i></i><b></b> <button type="button" class="enlace con-icono" data-agenda="empresa"><svg class="icono" aria-hidden="true"><use href="#i-agenda"/></svg> <span>Añadir al calendario</span></button></div>
+        </li>
+        <li data-meses="6">
+          <div class="cifra" data-cifra="6 meses" aria-hidden="true"></div>
+          <div data-claro><h3>La Administración: seis meses</h3><p>Si no resuelve la indemnización, puedes entender que te dice que no y acudir a los tribunales. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a91" target="_blank" rel="noopener">Ley 39/2015, art. 91</a></p></div>
+          <div class="tramo rosa"><i></i><b></b> <button type="button" class="enlace con-icono" data-agenda="administracion"><svg class="icono" aria-hidden="true"><use href="#i-agenda"/></svg> <span>Añadir al calendario</span></button></div>
+        </li>
+        <li data-fijo="No cuenta desde la entrega, sino desde el daño">
+          <div class="cifra" data-cifra="1 año" aria-hidden="true"></div>
+          <div data-claro><h3>Tu límite: un año</h3><p>Es lo que tienes para pedir la indemnización. A la Administración, desde que ocurrió el hecho o se notó el daño. A una empresa, desde que lo supiste. Si había contrato puede haber más margen, pero toma el año como referencia. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a67" target="_blank" rel="noopener">Ley 39/2015, art. 67</a> y <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763" target="_blank" rel="noopener">Código Civil, art. 1968</a></p></div>
+          <div class="tramo limite"><i></i><b></b></div>
+        </li>
+      </ol>
+    </div>
+    <div class="deberes" data-claro>
+      <h3>Lo que la entidad tenía que hacer sin que lo pidas</h3>
+      <p><strong>En 72 horas</strong> desde que conoce la brecha, avisar a la autoridad, salvo que el riesgo sea improbable. <a href="https://www.boe.es/doue/2016/119/L00001-00088.pdf" target="_blank" rel="noopener">RGPD, art. 33</a></p>
+      <p><strong>Sin dilación indebida</strong>, avisarte a ti si es probable que haya un alto riesgo. Hay excepciones, como que los datos estuvieran cifrados. <a href="https://www.boe.es/doue/2016/119/L00001-00088.pdf" target="_blank" rel="noopener">RGPD, art. 34</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="limites" data-zona="limites">
+  <div class="ancho">
+    <div class="frente">
+      <h2 data-claro>Lo que ningún escrito te garantiza</h2>
+      <div class="balanza" id="balanza" aria-hidden="true"></div>
+    </div>
+    <dl>
+      <div data-claro><dt>Una brecha no es dinero automático</dt><dd><p>Hay que demostrar un daño real y que viene de la infracción. Que tus datos salieran no basta. <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:62024CJ0526" target="_blank" rel="noopener">Asunto C-526/24</a></p></dd></div>
+      <div data-claro><dt>Un ataque no prueba un descuido</dt><dd><p>El juez tiene que examinar cada caso. A cambio, es la entidad quien debe probar que sus medidas eran apropiadas. <a href="https://curia.europa.eu/site/upload/docs/application/pdf/2023-12/cp230191es.pdf" target="_blank" rel="noopener">Asunto C-340/21</a></p></dd></div>
+      <div data-claro><dt>El temor puede contar</dt><dd><p>El miedo a que usen tus datos puede ser un daño inmaterial, siempre que demuestres que lo sufres de verdad. <a href="https://curia.europa.eu/site/upload/docs/application/pdf/2023-12/cp230191es.pdf" target="_blank" rel="noopener">Asunto C-340/21</a></p></dd></div>
+      <div data-claro><dt>Reclamar en serie se vuelve en contra</dt><dd><p>Pedir tus datos a muchas empresas solo para cobrar puede considerarse un abuso, y pueden negarse a contestar. <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:62024CJ0526" target="_blank" rel="noopener">Asunto C-526/24</a></p></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="protege" class="protege" data-zona="protege">
+  <div class="ancho">
+    <div class="guardia" id="guardia">
+      <div class="modo">
+        <h2 data-claro>Protégete hoy mismo</h2>
+        <p data-claro>Reclamar lleva meses. Esto se hace en un rato y evita que la filtración vaya a más. Marca cada paso cuando lo tengas<span class="con-candado"> y verás cerrarse el candado</span>.</p>
+        <div class="cerrojo" id="cerrojo" aria-hidden="true"></div>
+        <p class="cuenta" id="cuenta" role="status" data-claro>0 de 4 pasos</p>
+      </div>
+      <ol class="pasos" id="pasos">
+        <li><label>
+          <input type="checkbox" autocomplete="off">
+          <span class="ficha"><svg aria-hidden="true"><use href="#i-clave"/></svg></span>
+          <span class="dice"><strong>Cambia ya la contraseña</strong> La de ese servicio y la de cualquier otro sitio donde usaras la misma. Empieza por tu correo, porque desde él se recuperan las demás.</span>
+          <svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 5 5 9.500-11"/></svg>
+        </label></li>
+        <li><label>
+          <input type="checkbox" autocomplete="off">
+          <span class="ficha"><svg aria-hidden="true"><use href="#i-distintas"/></svg></span>
+          <span class="dice"><strong>No repitas ninguna</strong> Pon una distinta en cada sitio. Así, si se filtra una, las otras siguen a salvo. Un <a href="https://www.incibe.es/ciudadania/tematicas/contrasenas-seguras" target="_blank" rel="noopener">gestor de contraseñas</a> las crea y las recuerda por ti.</span>
+          <svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 5 5 9.500-11"/></svg>
+        </label></li>
+        <li><label>
+          <input type="checkbox" autocomplete="off">
+          <span class="ficha"><svg aria-hidden="true"><use href="#i-dos-pasos"/></svg></span>
+          <span class="dice"><strong>Activa la verificación en dos pasos</strong> Con la contraseña sola ya no podrán entrar. No des nunca ese código a quien te llame o te escriba, aunque diga que es tu banco.</span>
+          <svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 5 5 9.500-11"/></svg>
+        </label></li>
+        <li><label>
+          <input type="checkbox" autocomplete="off">
+          <span class="ficha"><svg aria-hidden="true"><use href="#i-cuelga"/></svg></span>
+          <span class="dice"><strong>No te fíes de quien ya sabe tus datos</strong> Que conozcan tu nombre, tu DNI o tu última factura no demuestra nada. No abras sus enlaces. Cuelga y llama tú al teléfono oficial.</span>
+          <svg class="tic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 5 5 9.500-11"/></svg>
+        </label></li>
+      </ol>
+    </div>
+    <h3 class="segun" data-claro>Según lo que haya salido</h3>
+    <ul class="casos">
+      <li><span class="ficha"><svg aria-hidden="true"><use href="#i-tarjeta"/></svg></span><div data-claro><h4>Tarjeta o cuenta</h4><p>Avisa a tu banco, pide que bloquee la tarjeta y repasa los movimientos. Si hay un cargo que no autorizaste, dilo cuanto antes. El límite es de 13 meses. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-16036" target="_blank" rel="noopener">RDL 19/2018, art. 43</a></p></div></li>
+      <li><span class="ficha"><svg aria-hidden="true"><use href="#i-dni"/></svg></span><div data-claro><h4>DNI</h4><p>Si aparecen contratos o deudas que no son tuyos, denúncialo a la Policía o a la Guardia Civil. El informe de la CIRBE, gratuito, enseña los préstamos a tu nombre, salvo los de poco importe. <a href="https://www.incibe.es/ciudadania/blog/el-servicio-del-cirbe-y-su-utilidad-en-la-deteccion-temprana-de-operaciones" target="_blank" rel="noopener">Cómo pedirlo</a></p></div></li>
+      <li><span class="ficha"><svg aria-hidden="true"><use href="#i-correo"/></svg></span><div data-claro><h4>Correo o teléfono</h4><p>Cuenta con recibir más estafas. En <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener">Have I Been Pwned</a> puedes ver si tu correo está en otras filtraciones. Si el móvil se queda sin línea de golpe, llama a tu operador, porque podrían haber duplicado tu SIM.</p></div></li>
+      <li><span class="ficha"><svg aria-hidden="true"><use href="#i-foto"/></svg></span><div data-claro><h4>Fotos o vídeos íntimos</h4><p>Si alguien los publica, no esperes a la reclamación. La AEPD tiene un <a href="https://www.aepd.es/canalprioritario" target="_blank" rel="noopener">Canal prioritario</a> para pedir que se retiren con urgencia.</p></div></li>
+    </ul>
+    <div class="telefono">
+      <a class="numero" href="tel:017">017</a>
+      <p><strong>¿No sabes por dónde empezar? Llama.</strong> Es el teléfono de ayuda de INCIBE, gratuito y confidencial, de 8 de la mañana a 11 de la noche, todos los días. También por WhatsApp, en el 900 116 117. <a href="https://www.incibe.es/linea-de-ayuda-en-ciberseguridad" target="_blank" rel="noopener">Más formas de contacto</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="dudas" class="dudas" data-zona="dudas">
+  <div class="ancho">
+    <div class="modo">
+      <h2 data-claro>Dudas frecuentes</h2>
+      <div class="pregunta" id="pregunta" aria-hidden="true"></div>
+    </div>
+    <div data-claro>
+    <details>
+      <summary>Mis datos acaban de salir. ¿Qué hago primero?</summary>
+      <div class="respuesta"><p>Protegerte. Tienes <a href="#protege">cuatro pasos para hoy mismo</a> y qué hacer según lo que haya salido. En <a href="https://brechas.es/guias/" target="_blank" rel="noopener">brechas.es</a> hay además una guía para cada tipo de dato. Después, la carta.</p></div>
+    </details>
+    <details>
+      <summary>¿Necesito abogado?</summary>
+      <div class="respuesta"><p>Para la carta y la reclamación ante la AEPD, no. Para demandar depende. La ley permite ir sin abogado ni procurador en los juicios verbales por cuantía de hasta 2.000 €, pero las demandas que piden la tutela de un derecho fundamental van por el juicio ordinario, y ahí sí hacen falta. La protección de datos es un derecho fundamental, así que consúltalo antes.</p></div>
+    </details>
+    <details>
+      <summary>¿Tengo que escribir a la empresa antes de ir a la AEPD?</summary>
+      <div class="respuesta"><p>Si reclamas por la brecha, <a href="https://www.aepd.es/preguntas-frecuentes/13-reclamaciones/FAQ-1309-posibilidad-de-reclamar-directamente-ante-incumplimiento" target="_blank" rel="noopener">no es obligatorio</a>. Si reclamas porque no te han dado acceso a tus datos, sí. En los dos casos conviene, porque la AEPD pide acreditar que tus datos están afectados.</p></div>
+    </details>
+    <details>
+      <summary>¿Y si la entidad es pública?</summary>
+      <div class="respuesta"><p>La autoridad puede declarar la infracción y ordenar medidas, pero a la Administración no le pone multas. Para la indemnización hay un procedimiento propio, el de responsabilidad patrimonial. Marca «Organismo o empresa pública» y el tercer escrito cambia solo.</p></div>
+    </details>
+    <details>
+      <summary>¿Puedo reclamar por otra persona?</summary>
+      <div class="respuesta"><p>Sí, con su representación acreditada, o con la patria potestad o la tutela si es menor. Desde los 14 años hace falta además su autorización expresa, y desde los 16 si se trata de su historia clínica. Estos escritos están en primera persona, así que tendrás que adaptarlos y adjuntar el documento que lo demuestre.</p></div>
+    </details>
+    <details>
+      <summary>¿Cómo sé que no guardáis lo que escribo?</summary>
+      <div class="respuesta"><p>El código de la página no envía nada, y su política de seguridad ordena al navegador bloquear las conexiones con otros servidores. Tampoco usa cookies ni estadísticas. La web está alojada en GitHub, que <a href="https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener">registra la dirección IP</a> de quien la visita, pero no recibe lo que escribes. Puedes comprobarlo tú: carga la página, desconecta internet y verás que todo sigue funcionando.</p></div>
+    </details>
+    <details>
+      <summary>¿Y mi navegador o mi teclado?</summary>
+      <div class="respuesta"><p>En todas las casillas pedimos que no se autocomplete, no se corrija y no se sugiera nada, así que el navegador no añade lo que escribes a su historial de formularios. Si aun así te ofrece guardar tu nombre o tu dirección, dile que no. El teclado del móvil es otra aplicación y una web no puede obligarle. En Android, Chrome le pide que no aprenda de lo que tecleas solo si estás en una ventana de incógnito. El Word y el PDF que descargues sí se quedan en tu dispositivo.</p></div>
+    </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer data-zona="cierre">
+  <div class="ancho">
+    <p class="remate"><span class="frase">Tus datos</span> <span class="palabra" id="final">son tuyos</span></p>
+    <div class="cierre" data-claro>
+      <p>Empieza por la carta. Es gratis y tienen un mes para contestarte.</p>
+      <a class="boton" href="#escritos">Preparar mis escritos</a>
+    </div>
+    <div class="pasalo" data-claro>
+      <p><strong>¿Conoces a alguien a quien le haya pasado?</strong> Pásale la web. El enlace no lleva nada de lo que has escrito.</p>
+      <div class="botones">
+        <a class="boton con-icono" href="https://wa.me/?text=Si%20se%20han%20filtrado%20tus%20datos%20en%20una%20brecha%2C%20aqu%C3%AD%20puedes%20preparar%20gratis%20la%20carta%20a%20la%20empresa%20y%20la%20reclamaci%C3%B3n%20para%20la%20AEPD%3A%20https%3A%2F%2Freclamatusdatos.es%2F" target="_blank" rel="noopener" aria-label="Enviar por WhatsApp"><svg class="icono" aria-hidden="true"><use href="#i-mensaje"/></svg> <span>WhatsApp</span></a>
+        <a class="boton claro con-icono" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Freclamatusdatos.es%2F" target="_blank" rel="noopener" aria-label="Compartir en Facebook"><svg class="icono" aria-hidden="true"><use href="#i-facebook"/></svg> <span>Facebook</span></a>
+        <a class="boton claro con-icono" href="https://x.com/intent/post?text=Si%20se%20han%20filtrado%20tus%20datos%20en%20una%20brecha%2C%20aqu%C3%AD%20puedes%20preparar%20gratis%20la%20carta%20a%20la%20empresa%20y%20la%20reclamaci%C3%B3n%20para%20la%20AEPD&amp;url=https%3A%2F%2Freclamatusdatos.es%2F" target="_blank" rel="noopener" aria-label="Publicar en Twitter, ahora X"><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg> <span>Twitter</span></a>
+        <button type="button" class="boton claro con-icono" id="enlace"><svg class="icono" aria-hidden="true"><use href="#i-enlace"/></svg> <span>Copiar enlace</span></button>
+      </div>
+      <p class="oculto" id="anuncio" role="status"></p>
+    </div>
+    <nav class="mapa" aria-label="Secciones, al pie" data-claro>
+      <a href="#papeles">Qué puedes pedir</a>
+      <a href="#entrega">Cómo se entrega</a>
+      <a href="#plazos">Plazos</a>
+      <a href="#protege">Protégete</a>
+      <a href="#dudas">Dudas</a>
+      <a href="#escritos">Preparar escritos</a>
+    </nav>
+    <div class="legal">
+      <p data-claro><strong>Esta web solo genera escritos, no almacena datos.</strong> Iniciativa independiente, sin relación con la AEPD, con brechas.es ni con ninguna empresa o administración. Los modelos son orientativos y no sustituyen el consejo de un abogado. Textos legales contrastados el 22 de diciembre de 2026.</p>
+      <p data-claro><a href="https://github.com/reclamatusdatos/reclamatusdatos.github.io" target="_blank" rel="noopener">Código abierto</a>, versión 2026.12.1</p>
+      <p data-claro>Hecho con ❤️ en España por <a href="https://github.com/JavierOlmedo" target="_blank" rel="noopener">Javier Olmedo</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/textos.js"></script>
+<script src="js/docx.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/escena.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

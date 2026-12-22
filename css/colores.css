@@ -1,0 +1,25 @@
+/* Neutra: fondo blanco, letras negras y azul. */
+:root {
+  --hoja-1: #ffffff; --hoja-2: #fff0a3; --hoja-3: #ffcfd8; --tinta: #0a0d18; --canto: 1.5px #0a0d18;
+  --hueco: #dbe4ff; --hueco-tinta: #0a2fbf; --aviso: #0a3cff; --aviso-tinta: #ffffff;
+  --promesa: #b9f2cf; --promesa-texto: #0a0d18; --segundo: #0a0d18; --segundo-texto: #ffffff;
+  --casilla: #e8eeff; --casilla-texto: #0a0d18; --casilla-marca: #4d5875; --casilla-raya: #0a0d18;
+  --chispas: #0a3cff #0a3cff #0a0d18 #6f8dff;
+}
+:root, [data-zona] {
+  color-scheme: light; --fondo: #ffffff; --texto: #0a0d18; --firme: #0a3cff; --sobre: #ffffff; --realce: #0a3cff;
+  --banda: #dbe4ff;
+  --luz: #e3eaff; --letra: #0a3cff; --letra-2: #0a0d18; --lejos: #7f97e8; --filo: #ffffff; --corte: 0.8;
+}
+[data-zona='escritos'] {
+  --fondo: #e8eeff; --suave: #3d4763; --alarma: #b3001b; --caja: #ffffff; --caja-viva: #cbd8ff; --raya: #5d6b94;
+  --luz: #f4f7ff; --filo: #e8eeff;
+}
+[data-zona='limites'] {
+  color-scheme: dark; --fondo: #0a3cff; --texto: #ffffff; --firme: #ffffff; --sobre: #0a3cff; --realce: #ffffff;
+  --luz: #2f5aff; --letra: #ffffff; --letra-2: #c3d1ff; --lejos: #8aa3ff; --filo: #0a32d6;
+}
+[data-zona='protege'] {
+  --fondo: #b9f2cf; --firme: #0a0d18; --sobre: #b9f2cf; --realce: #0a2fbf; --banda: #8fdcae;
+  --luz: #d3f9e1; --lejos: #5f9fc4; --filo: #b9f2cf;
+}
