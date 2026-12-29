@@ -220,9 +220,17 @@ test('ni la firma ni un título quedan sueltos en una página', () => {
 test('la página no carga nada de fuera ni deja enviar datos', () => {
   const raiz = path.join(__dirname, '..')
   const html = fs.readFileSync(path.join(raiz, 'index.html'), 'utf8')
-  assert.match(html, /connect-src 'none'; form-action 'none'/)
+  // Lo único de fuera es Google Analytics, y solo para contar visitas.
+  assert.match(html, /script-src 'self' https:\/\/www\.googletagmanager\.com; /)
+  assert.match(html, /connect-src https:\/\/\*\.google-analytics\.com https:\/\/\*\.analytics\.google\.com; form-action 'none'/)
+  const etiqueta = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-06MVK7GK0S"></script>'
+  assert.equal(html.split(etiqueta).length, 2)
+  // Sin la dirección completa: detrás de «#» puede ir la entidad.
+  const visitas = fs.readFileSync(path.join(raiz, 'js/analitica.js'), 'utf8')
+  assert.match(visitas, /page_location: location\.origin \+ location\.pathname/)
+  assert.doesNotMatch(visitas, /location\.(href|hash|search)|querySelector|getElementById|\.value/)
   // La dirección canónica solo es una etiqueta, el navegador no la carga.
-  assert.doesNotMatch(html.replace(/<link rel="canonical"[^>]*>/, ''), /<(script|link|img|iframe)[^>]+(src|href)="(https?:)?\/\//)
+  assert.doesNotMatch(html.replace(/<link rel="canonical"[^>]*>/, '').replace(etiqueta, ''), /<(script|link|img|iframe)[^>]+(src|href)="(https?:)?\/\//)
   for (const f of html.matchAll(/<form[^>]*>/g)) {
     assert.match(f[0], /autocomplete="off"/)
     assert.match(f[0], /spellcheck="false"/)

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- El navegador bloquea cualquier envío: connect-src y form-action en 'none'. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<!-- El navegador bloquea cualquier envío, salvo las visitas que cuenta Google Analytics (js/analitica.js). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Reclama tus datos: escritos gratis si una empresa los ha filtrado</title>
 <meta name="description" content="Prepara la carta a la empresa, la reclamación ante la AEPD y la petición de indemnización por una filtración o brecha de datos. Gratis, sin registro y sin que tus datos salgan del navegador.">
@@ -639,7 +639,7 @@
     </details>
     <details>
       <summary>¿Cómo sé que no guardáis lo que escribo?</summary>
-      <div class="respuesta"><p>El código de la página no envía nada, y su política de seguridad ordena al navegador bloquear las conexiones con otros servidores. Tampoco usa cookies ni estadísticas. La web está alojada en GitHub, que <a href="https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener">registra la dirección IP</a> de quien la visita, pero no recibe lo que escribes. Puedes comprobarlo tú: carga la página, desconecta internet y verás que todo sigue funcionando.</p></div>
+      <div class="respuesta"><p>El código de la página no envía nada de lo que escribes, y su política de seguridad ordena al navegador bloquear las conexiones con otros servidores, salvo Google Analytics. Lo usamos para contar las visitas: pone cookies en tu navegador, pero no recibe lo que escribes ni el nombre de la entidad. La web está alojada en GitHub, que <a href="https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener">registra la dirección IP</a> de quien la visita, pero no recibe lo que escribes. Puedes comprobarlo tú: carga la página, desconecta internet y verás que todo sigue funcionando.</p></div>
     </details>
     <details>
       <summary>¿Y mi navegador o mi teclado?</summary>
@@ -678,12 +678,14 @@
     </nav>
     <div class="legal">
       <p data-claro><strong>Esta web solo genera escritos, no almacena datos.</strong> Iniciativa independiente, sin relación con la AEPD, con brechas.es ni con ninguna empresa o administración. Los modelos son orientativos y no sustituyen el consejo de un abogado. Textos legales contrastados el 22 de diciembre de 2026.</p>
-      <p data-claro><a href="https://github.com/reclamatusdatos/reclamatusdatos.github.io" target="_blank" rel="noopener">Código abierto</a>, versión 2026.12.1</p>
+      <p data-claro><a href="https://github.com/reclamatusdatos/reclamatusdatos.github.io" target="_blank" rel="noopener">Código abierto</a>, versión 2026.12.2</p>
       <p data-claro>Hecho con ❤️ en España por <a href="https://github.com/JavierOlmedo" target="_blank" rel="noopener">Javier Olmedo</a>. ¿Te ha servido? <a href="https://buymeacoffee.com/javierolmedo" target="_blank" rel="noopener">Invítame a un café ☕</a></p>
     </div>
   </div>
 </footer>
 
+<script src="js/analitica.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-06MVK7GK0S"></script>
 <script src="js/textos.js"></script>
 <script src="js/docx.js"></script>
 <script src="js/pdf.js"></script>

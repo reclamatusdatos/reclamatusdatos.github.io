@@ -44,11 +44,11 @@ Esta web hace esa parte. Cuentas una vez lo que ha pasado y te llevas los escrit
 
 <img src="capturas/privacidad.jpg" alt="El aviso de la web: todo pasa en tu navegador, no se envía a ningún sitio y se borra al salir">
 
-Esta web **solo genera escritos**. No tiene base de datos, ni cuentas, ni cookies, ni estadísticas. No hace falta creérselo:
+Esta web **solo genera escritos**. No tiene base de datos ni cuentas. Las visitas se cuentan con Google Analytics, que usa cookies pero no recibe nada de lo que se escribe. No hace falta creérselo:
 
 1. **Desconecta internet** con la página ya abierta. Sigue funcionando igual, descargas incluidas.
-2. **Mira la red.** Pulsa F12, abre la pestaña «Red» y rellena el formulario. No aparece ninguna petición.
-3. **Lee el código.** La página lleva una política de seguridad (`connect-src 'none'` y `form-action 'none'`) que ordena al navegador bloquear cualquier envío a otro servidor.
+2. **Mira la red.** Pulsa F12, abre la pestaña «Red» y rellena el formulario. Las únicas peticiones a otro sitio son las de Google Analytics, y ninguna lleva lo que escribes.
+3. **Lee el código.** La página lleva una política de seguridad (`connect-src` solo con Google Analytics y `form-action 'none'`) que ordena al navegador bloquear los envíos a cualquier otro servidor.
 
 <details>
 <summary><strong>Los detalles, para quien quiera mirarlo a fondo</strong></summary>
@@ -56,7 +56,7 @@ Esta web **solo genera escritos**. No tiene base de datos, ni cuentas, ni cookie
 - Cada casilla pide al navegador que no recuerde lo tecleado (`autocomplete="off"`), no lo corrija (`autocorrect="off"`), no sugiera texto (`writingsuggestions="false"`) ni lo pase por el corrector ortográfico (`spellcheck="false"`), que en Chrome y Edge puede enviarlo a sus servidores si está activado el modo mejorado.
 - El teclado del móvil es otra aplicación y una web no puede obligarle a no aprender. En Android, Chrome solo se lo pide en una ventana de incógnito, y la página lo avisa.
 - GitHub Pages, donde se aloja, registra la dirección IP de las visitas. Lo que se escribe no le llega.
-- No hay librerías de terceros ni CDN. El Word y el PDF los escriben `js/docx.js` y `js/pdf.js`, sin autor ni fecha en los metadatos.
+- No hay librerías de terceros ni CDN, salvo la etiqueta de Google Analytics. El Word y el PDF los escriben `js/docx.js` y `js/pdf.js`, sin autor ni fecha en los metadatos.
 - El aviso para el calendario (`.ics`) no lleva el nombre de la entidad ni nada de lo escrito, porque ese calendario suele estar en la nube. El enlace para compartir, tampoco.
 - El DNI no aparece en la carta a la entidad, porque allí no hace falta.
 
@@ -137,7 +137,7 @@ Iniciativa independiente, sin relación con la AEPD, con brechas.es ni con ningu
 
 El código tiene [licencia MIT](LICENSE): puedes usarlo, copiarlo y adaptarlo, siempre que conserves el aviso de la licencia. La letra Familjen Grotesk tiene la suya, en la carpeta `fuentes/`.
 
-Versión 2026.12.1
+Versión 2026.12.2
 
 <div align="center">
 
