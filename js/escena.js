@@ -12,11 +12,13 @@
   // ---------- La frase de la portada ----------
   const palabra = $('palabra')
   const frase = $('frase')
+  // La portada y la guía comparten este fichero: cada página trae su frase, y las figuras que no tenga se saltan.
+  const INICIO = { frase: frase.textContent, palabra: palabra.textContent }
   let nombre = ''
   function ponerNombre(n) {
     nombre = n
-    frase.textContent = n ? 'Tus datos salieron de' : 'Se filtraron'
-    palabra.textContent = n || 'tus datos'
+    frase.textContent = n ? 'Tus datos salieron de' : INICIO.frase
+    palabra.textContent = n || INICIO.palabra
     palabra.classList.toggle('larga', n.length > 9)
   }
 
@@ -86,7 +88,7 @@
   const LETRAS = 'abcdefghijklmnopqrstuvwxyz0123456789@.-'
   const visible = (r) => r.bottom > 0 && r.top < innerHeight
 
-  $('datos').addEventListener('input', (e) => {
+  $('datos')?.addEventListener('input', (e) => {
     const campo = e.target
     const caja = campo.matches('[type="checkbox"], [type="radio"]') ? campo.parentElement : campo
     const texto = (e.data || (campo.matches('select') ? campo.selectedOptions[0].textContent : campo.type === 'date' ? campo.value : campo.parentElement.textContent)).replace(/\s/g, '') || LETRAS
@@ -751,12 +753,12 @@
   const paradas = []
   const parada = (el, op) => {
     const s = { el, alfa: 1, prof: 16, letra: 14, fuga: 0, giro: 0, bufer: bufer(metas, gl.DYNAMIC_DRAW), w: 0, h: 0, y: 0, x: 0, ...op }
-    paradas.push(s)
+    if (el) paradas.push(s)
     return s
   }
   // De 13 a 18 px en un nombre corto. En uno largo la palabra encoge, y sus letras con ella, para que se siga leyendo.
   const menuda = (s) => Math.min(V.w < 720 ? 11 : 18, Math.max(s.cuerpo * 0.062, Math.min(13, s.cuerpo * 0.085)))
-  const portada = parada(palabra, { fuga: 1, letra: menuda, prof: 8, grosor: 34, dibujar: (x, w, h) => { portada.cuerpo = letrero(x, w, h, nombre || 'tus datos').cuerpo } })
+  const portada = parada(palabra, { fuga: 1, letra: menuda, prof: 8, grosor: 34, dibujar: (x, w, h) => { portada.cuerpo = letrero(x, w, h, nombre || INICIO.palabra).cuerpo } })
   for (const f of document.querySelectorAll('.forma')) parada(f, { dibujar: FIGURAS[f.dataset.forma], prof: f.dataset.forma === 'euro' ? 10 : 120, grosor: f.dataset.forma === 'euro' ? 60 : 14, giro: 0.34, letra: 14 })
   // En el formulario las letras no dibujan nada: dan vueltas alrededor del papel.
   parada($('bloc'), { anillo: true, tramo: $('escritos'), letra: 14 })
@@ -816,7 +818,7 @@
     return p
   })
   let claros = []
-  const pegadas = [document.querySelector('.regla'), document.querySelector('.acciones')]
+  const pegadas = [document.querySelector('.regla'), document.querySelector('.acciones')].filter(Boolean)
   function medir() {
     const y0 = scrollY
     for (const s of paradas) {
@@ -824,7 +826,7 @@
       const arriba = r.top + y0
       const aire = s.tramo ? Math.min(240, r.height * 0.22) : r.height / 2 - Math.max(r.height * 0.31, 130)
       // En los plazos, la regla pegada tapa lo alto de la ventana: el centro que se ve queda más abajo.
-      const baja = s.silueta ? (pegadas[0].offsetHeight + 68) / 2 : 0
+      const baja = s.silueta && document.querySelector('.regla') ? (pegadas[0].offsetHeight + 68) / 2 : 0
       s.ini = arriba + aire - baja
       s.fin = arriba + r.height - aire - baja
       if (Math.abs(s.el.clientWidth - s.w) > 1 || Math.abs(s.el.clientHeight - s.h) > 1) s.cruda = true

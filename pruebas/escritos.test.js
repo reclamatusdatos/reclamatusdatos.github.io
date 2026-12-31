@@ -301,3 +301,32 @@ test('cada hueco de los escritos lleva a una casilla que existe', () => {
       for (const h of b.s.matchAll(/\[([^\]\n]+)\]/g)) assert.ok(mapa[h[1]], h[1])
   }
 })
+
+test('la guía cumple lo mismo que la portada', () => {
+  const raiz = path.join(__dirname, '..')
+  const leer = (f) => fs.readFileSync(path.join(raiz, f), 'utf8')
+  const guia = leer('que-hacer-filtracion-de-datos/index.html')
+  const portada = leer('index.html')
+  const direccion = 'https://reclamatusdatos.es/que-hacer-filtracion-de-datos/'
+  const politica = /<meta http-equiv="Content-Security-Policy"[^>]+>/
+  assert.equal(guia.match(politica)[0], portada.match(politica)[0])
+  const etiqueta = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-06MVK7GK0S"></script>'
+  assert.equal(guia.split(etiqueta).length, 2)
+  assert.doesNotMatch(guia.replace(/<link rel="canonical"[^>]*>/, '').replace(etiqueta, ''), /<(script|link|img|iframe)[^>]+(src|href)="(https?:)?\/\//)
+  assert.doesNotMatch(guia, /<(form|input|textarea)|\son\w+=|\sstyle="|<style|<script>/)
+  // Lo que ven los buscadores: una dirección propia, en el mapa y enlazada desde la portada.
+  for (const e of ['rel="canonical" href="', 'og:url" content="']) assert.ok(guia.includes(e + direccion + '"'), e)
+  assert.ok(leer('sitemap.xml').includes('<loc>' + direccion + '</loc>'))
+  assert.ok(portada.includes('href="/que-hacer-filtracion-de-datos/"'))
+  assert.ok(guia.match(/<title>([^<]+)/)[1].length <= 60)
+  for (const h of [guia, portada]) assert.ok(h.match(/name="description" content="([^"]+)"/)[1].length <= 155)
+  const fichas = JSON.parse(guia.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph']
+  assert.deepEqual(fichas.map((f) => f['@type']), ['Article', 'BreadcrumbList'])
+  // Nada roto: anclas, iconos, ficheros y el sitio de la portada al que mandan los botones.
+  for (const [, i] of guia.matchAll(/<use href="#([^"]+)"/g)) assert.ok(guia.includes(`<symbol id="${i}"`), i)
+  for (const [, a] of guia.matchAll(/href="#([\w-]+)"/g)) assert.ok(guia.includes(`id="${a}"`), a)
+  for (const [, a] of guia.matchAll(/href="\/#([\w-]+)"/g)) assert.ok(portada.includes(`id="${a}"`), a)
+  for (const [, f] of guia.matchAll(/(?:src|href)="\/([\w-]+\/?[\w./-]*\.\w+)"/g)) assert.ok(fs.existsSync(path.join(raiz, f)), f)
+  assert.doesNotMatch(leer('css/guia.css'), /#[0-9a-f]{3,8}\b/i)
+  assert.doesNotMatch(guia.replace(/<script[\s\S]*?<\/script>|<[^>]+>/g, ''), /[–—;]/)
+})

@@ -34,6 +34,7 @@ Esta web hace esa parte. Cuentas una vez lo que ha pasado y te llevas los escrit
 - **Te explica cómo se entrega** cada uno y cómo guardar la prueba.
 - **Calcula los plazos** con fecha, y los pasa a tu calendario si quieres.
 - **Te ayuda a protegerte ya.** Cuatro pasos para hoy mismo, qué hacer según lo que haya salido (tarjeta, DNI, correo, fotos) y el teléfono 017 de INCIBE.
+- **Te guía si te acabas de enterar.** [Qué hacer, paso a paso](https://reclamatusdatos.es/que-hacer-filtracion-de-datos/), con el plazo de cada cosa y qué hacer según el dato que haya salido.
 - **También te dice lo que no va a pasar.** Reclamar ante la AEPD, por ejemplo, no te da dinero.
 
 <img src="capturas/plazos.jpg" alt="El calendario de plazos, con la fecha límite para que la entidad conteste a la carta">
@@ -89,9 +90,11 @@ HTML, CSS y JavaScript, sin dependencias y sin nada que compilar. Las letras de 
 
 ```
 index.html            La página
+que-hacer-filtracion-de-datos/   La guía, desde el primer día hasta la indemnización
 404.html              Lo que se ve si la dirección no existe
 css/colores.css       Todos los colores, también los de la animación
 css/estilos.css       El resto de los estilos
+css/guia.css          Lo propio de la guía
 js/textos.js          El texto de los escritos
 js/docx.js            Generador de Word
 js/pdf.js             Generador de PDF
@@ -137,7 +140,7 @@ Iniciativa independiente, sin relación con la AEPD, con brechas.es ni con ningu
 
 El código tiene [licencia MIT](LICENSE): puedes usarlo, copiarlo y adaptarlo, siempre que conserves el aviso de la licencia. La letra Familjen Grotesk tiene la suya, en la carpeta `fuentes/`.
 
-Versión 2026.12.2
+Versión 2026.12.3
 
 <div align="center">
 
